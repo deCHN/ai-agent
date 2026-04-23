@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.*
+
+# Logs and temp files
+*.log
+tmp/
+temp/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# Go
+bin/
+dist/
+coverage.out
